@@ -44,7 +44,7 @@ I build tools across **filesystems, infrastructure, and developer platforms**.
 
 ## 📱 My Android apps on Google Play
 
-**639 user reviews** across **7 apps** · **27 languages** · **476 different device models** · 2016–2025
+**639 user reviews** across **7 apps** · **27 languages** · **476 different device models** · 2016–2020
 ### 💬 Top user comments
 
 **Optimizing Apps fix**
