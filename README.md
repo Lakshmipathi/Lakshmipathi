@@ -8,7 +8,10 @@ I build tools across **filesystems, infrastructure, and developer platforms**.
 
 - [**FOSS India Awards**](http://www.giis.co.in/LFY.png) winner (giis)
 - Featured in **Linux For You** (India), [**Linux Format**](http://www.giis.co.in/giis_LXF.jpg) (UK), [**CT Magazine**](https://giis.co.in/ct_pg1_Jan_2014.jpg) (Germany), [**Genbeta**](https://bit.ly/37S64BH) (Spain)
-- Speaker at [**FOSSASIA**](https://www.youtube.com/watch?v=pTxi-APR3J4)
+- Speaker at
+  [**FOSSUnited**](https://www.youtube.com/live/7ChxYYjlvpc?t=8610)
+  [OpenSourceIndia](https://www.opensourceindia.in/osi-speakers-2026/lakshmipathi-ganapathi/)
+  [**FOSSASIA**](https://www.youtube.com/watch?v=pTxi-APR3J4)
 
 #### Filesystem tools
 
