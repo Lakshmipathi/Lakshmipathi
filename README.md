@@ -1,6 +1,6 @@
 ### Hi, I'm Lakshmipathi
 
-Linux engineer. 21 years of open source — from kernel modules to web platforms to Android apps.
+Linux engineer. 21 years of open source — from kernel modules to web platforms to Android apps. Creator and Co-founder www.webminal.org
 
 I build tools across **filesystems, infrastructure, and developer platforms**.
 
@@ -39,19 +39,6 @@ I build tools across **filesystems, infrastructure, and developer platforms**.
 - **Link2Cloud** — Run apps directly from cloud storage via sshfs. [Demo](https://www.youtube.com/watch?v=KpmVVDBpsCE).
 - **[Optimising App Fixer](https://play.google.com/store/apps/details?id=in.co.giis.optimisingappfixer)** — Fixed the infamous "Optimising App" boot loop by debugging Zygote process.
 
-#### Skills
-
-```
-Filesystems    BTRFS, ext2/3/4, XFS, OneFS
-Languages      C, Python, Rust, Go, Bash
-Infra          Kubernetes (CKA), Docker, AWS, GCP, Ansible, Pulumi
-Kernel         eBPF, xfstests, QEMU, KernelCI
-```
-
-#### Get in touch
-
-- Blog: [giis.co.in](https://giis.co.in)
-- Email: lakshmipathi.g@gmail.com
 ## 📱 My Android apps on Google Play
 
 **639 user reviews** across **7 apps** · **27 languages** · **476 different device models** · 2016–2025
@@ -95,4 +82,17 @@ Kernel         eBPF, xfstests, QEMU, KernelCI
 
 > "About as straight forward as a app can get." — ★★★★★, 2016
 
-  
+
+#### Skills
+
+```
+Filesystems    BTRFS, ext2/3/4, XFS, OneFS
+Languages      C, Python, Rust, Go, Bash
+Infra          Kubernetes (CKA), Docker, AWS, GCP, Ansible, Pulumi
+Kernel         eBPF, xfstests, QEMU, KernelCI
+```
+
+#### Get in touch
+
+- Blog: [giis.co.in](https://giis.co.in)
+- Email: lakshmipathi.g@gmail.com
