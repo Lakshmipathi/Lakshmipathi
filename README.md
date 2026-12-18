@@ -49,7 +49,7 @@ I build tools across **filesystems, infrastructure, and developer platforms**.
 
 **Optimizing Apps fix**
 
-> "This is the only REAL answer to the problem i could find on the whole internet. … Thanks to you so my reboot now only lasts less than 1 min, before it was more than 20 minutes. 5 stars are just not enough." — ★★★★★, 2019
+> "This is the only REAL answer to the problem i could find on the whole internet. Many people give many advices, like: -rebooting with or without the recharging cable connected -rebooting with or without the SD card in its slot -many many more else. Almost everybody advices to do a factory reset if all of their methods have proven uneffective. They just don't work, because they don't address the problem. Moreover, a factory reset wouldn't work for me for just one simple reason: i have no app installed on my phone. The apps involved are ALL system apps. That means that a factory reset would not solve the problem, or at least it would just temporarily. Thank you so much, such a comprehension of how things work, and such a capacity of creating a solution so easy for the everyday user. Thanks to you so my reboot now only lasts less than 1 min, before it was more than 20 minutes. 5 stars are just not enough." — ★★★★★, 2019
 
 > "This app actually worked on the first attempt. To say that i was surprised is an understatement. The 'App optimization x of xx' problem is pervasive and solutions range from intermediate to advanced … This app bypassed those potential solutions and solved the problem immediately. Well done app developers." — ★★★★★, 2020
 
