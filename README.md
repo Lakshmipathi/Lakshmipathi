@@ -52,3 +52,47 @@ Kernel         eBPF, xfstests, QEMU, KernelCI
 
 - Blog: [giis.co.in](https://giis.co.in)
 - Email: lakshmipathi.g@gmail.com
+## 📱 My Android apps on Google Play
+
+**639 user reviews** across **7 apps** · **27 languages** · **476 different device models** · 2016–2025
+### 💬 Top user comments
+
+**Optimizing Apps fix**
+
+> "This is the only REAL answer to the problem i could find on the whole internet. … Thanks to you so my reboot now only lasts less than 1 min, before it was more than 20 minutes. 5 stars are just not enough." — ★★★★★, 2019
+
+> "This app actually worked on the first attempt. To say that i was surprised is an understatement. The 'App optimization x of xx' problem is pervasive and solutions range from intermediate to advanced … This app bypassed those potential solutions and solved the problem immediately. Well done app developers." — ★★★★★, 2020
+
+> "Ever since rooting it with SU it's been doing the optimizing apps and taking 20 mins to start, downloaded this, hit fix it and Wham, starts straight away, much thanks." — ★★★★★, 2018 (Nexus 4)
+
+> "Brilliant ! One click fix instead of waiting for 114 apps to optimize on every boot. Saved me a lot of hassle." — ★★★★★, 2017
+
+> "Amazingly worked Nexus 10! Thanks! I think it even reduced boot time by 50%!!!" — ★★★★★, 2017
+
+> "A life saver 😍, thanks for this app and your great support" — ★★★★★
+
+> "Developer replied back within 12 hours. My tab is up now … Thanks also to the developer!!" — ★★★★★, 2018
+
+**parted4Android**
+
+> "Best alternative to AParted apps. … Good partitioning and SD card repair tool. In my opinion it's the second best out there! Root required!" — ★★★★★, 2021
+
+> "Super!!! It was the only one that managed to format my GPT SD card into multiple partitions and mount them all!!!" — ★★★★★, 2017 (translated from Portuguese)
+
+> "Worked perfectly using a custom ROM of marshmallow (lineage)." — ★★★★★, 2019
+
+> "Honestly not sure why it has such low ratings. Always works a charm for me!" — ★★★★★, 2018
+
+**Eraser**
+
+> "The best of the best… no need to use a PC. I had partitioned my SD card and then tried in vain to recover it with several apps on PC and Android, but with this app I got the full size of my card back… thank you so much, developer." — ★★★★★, 2016 (translated from French)
+
+**Root Protector**
+
+> "Works great on my Nexus 6 running cm13. Right on!" — ★★★★★, 2016
+
+**RAM Cleanup**
+
+> "About as straight forward as a app can get." — ★★★★★, 2016
+
+  
